@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+outputs/*.csv
+outputs/*.xlsx
+outputs/*.png
+data/raw/
+data/private/
+*.tmp
